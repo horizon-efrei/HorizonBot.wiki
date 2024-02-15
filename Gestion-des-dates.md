@@ -1,7 +1,6 @@
 ## Donner une date valide à Horizon Bot
 
 Dans certaines commandes, comme les rappels (`/reminders`) ou les eclasses (`/eclass`), il faut donner une date au bot. Voici les différents formats acceptés. Si vous spécifiez un jour sans heure, alors l'heure sera définie à midi automatiquement.
-Les dates 
 Exemples de dates reconnues :
 - `aujourd'hui`, `aujourd'hui à 14h30`, `ajrd`, `ajrd à 8h`
 - `demain`, `dm`
