@@ -5,6 +5,7 @@ Exemples de dates reconnues :
 - `aujourd'hui`, `aujourd'hui à 14h30`, `ajrd`, `ajrd à 8h`
 - `demain`, `dm`
 - `après-demain`, `apdm`, `apres demain à minuit`
+- `samedi soir`, `dimanche à 19h`
 - `14/08/2024 aprem`, `mardi après-midi`
 - `lundi`, `mardi`, `mercredi`, `jeudi`, `vendredi`, `samedi`, `dimanche`
 - `lundi prochain`, `mardi prochain`, `mercredi prochain`, `jeudi prochain`, `vendredi prochain`, `samedi prochain`, `dimanche prochain`
